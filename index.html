@@ -186,7 +186,7 @@
                     <div class="h-px bg-[#9D5B34]/20 flex-1"></div>
                 </div>
 
-                <!-- โซนบัญชีธนาคาร + กล่องเตือนต่างๆ (สลับสีใหม่ไม่ซ้ำกันและไม่เหมือนเว็บเดิม: เขียว -> ชมพู -> เหลือง -> เขียว -> ชมพู) -->
+                <!-- โซนบัญชีธนาคาร + กล่องเตือนต่างๆ (สลับสีใหม่ไม่ซ้ำกันและไม่เหมือนเว็บเดิม: ชมพู -> เขียว -> เหลือง -> เขียว -> ชมพู) -->
                 <div class="space-y-4">
                     
                     <!-- 1. บัตรกสิกรไทย (ซ่อนด้วย CSS hidden เพื่อคง element เดิมไว้) -->
@@ -210,6 +210,25 @@
                         </div>
                     </div>
 
+                    <!-- กล่องคัดลอกข้อความโน๊ตสลิป (ย้ายมาอยู่บน TrueMoney สีชมพู #FFBEDA) -->
+                    <div class="relative bg-[#FFBEDA] rounded-[20px] p-3.5 border border-white/80 shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:brightness-95 transition-all" onclick="copyText('โอนให้ร้านhnh Line : @818wsqmd', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
+                        <div class="flex items-center gap-2.5">
+                            <div class="bg-white p-2 rounded-xl text-brown-600 flex-shrink-0 shadow-sm border border-[#9D5B34]/15">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+                                </svg>
+                            </div>
+                            <div class="text-left">
+                                <div class="text-[10px] font-semibold text-brown-500">โน๊ตสลิปทุกครั้งนะคะ</div>
+                                <div class="text-[12px] font-bold text-brown-600">โอนให้ร้านhnh Line : @818wsqmd</div>
+                            </div>
+                        </div>
+                        <button class="note-btn bg-white text-brown-600 hover:bg-white/80 text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1 shrink-0 border border-[#9D5B34]/20 transition-colors pointer-events-none shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                            คัดลอก
+                        </button>
+                    </div>
+
                     <!-- 2. บัตร TrueMoney (สีเขียว #C7F5E4 - สลับใหม่ไม่ซ้ำเว็บเดิม) -->
                     <div class="virtual-card relative bg-[#C7F5E4] rounded-[24px] p-5 shadow-lg shadow-[#C7F5E4]/50 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('0840452028', this, 'true', 'คัดลอกเลขบัญชีแล้ว')">
                         <svg class="absolute -left-6 -top-6 w-32 h-32 text-white opacity-35 transform rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
@@ -229,25 +248,6 @@
                                 <div class="text-brown-600 font-bold text-[22px] tracking-widest leading-none drop-shadow-md">084-045-2028</div>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- 3. กล่องคัดลอกข้อความโน๊ตสลิป (สีชมพู #FFBEDA - สลับใหม่ไม่ซ้ำเว็บเดิม) -->
-                    <div class="relative bg-[#FFBEDA] rounded-[20px] p-3.5 border border-white/80 shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:brightness-95 transition-all" onclick="copyText('โอนให้ร้านhnh Line : @818wsqmd', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
-                        <div class="flex items-center gap-2.5">
-                            <div class="bg-white p-2 rounded-xl text-brown-600 flex-shrink-0 shadow-sm border border-[#9D5B34]/15">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
-                                </svg>
-                            </div>
-                            <div class="text-left">
-                                <div class="text-[10px] font-semibold text-brown-500">โน๊ตสลิปทุกครั้งนะคะ</div>
-                                <div class="text-[12px] font-bold text-brown-600">โอนให้ร้านhnh Line : @818wsqmd</div>
-                            </div>
-                        </div>
-                        <button class="note-btn bg-white text-brown-600 hover:bg-white/80 text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1 shrink-0 border border-[#9D5B34]/20 transition-colors pointer-events-none shadow-sm">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-                            คัดลอก
-                        </button>
                     </div>
 
                     <!-- 4. กล่องเตือน +2 บาท Wallet (สีเหลือง #FFF9CA - ซ่อนด้วย CSS hidden ตามคำขอ) -->
